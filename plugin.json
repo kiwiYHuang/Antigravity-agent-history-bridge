@@ -1,0 +1,17 @@
+{
+  "name": "agent-history-bridge",
+  "displayName": "Agent 历史接续",
+  "version": "1.2.0",
+  "description": "自动探测并浏览本机已安装的 Coding Agent（Claude Code、Codex、WorkBuddy、CodeBuddy、Antigravity、OpenCode、Pi）对话历史，支持预览完整对话气泡、按原项目文件夹自动建项并归类导入到 Antigravity（原目录不存在时放入普通会话）、附加为上下文或导出 JSON。",
+  "logo": "assets/logo.svg",
+  "author": "kiwiYHuang",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kiwiYHuang/Antigravity-agent-history-bridge.git"
+  },
+  "suggestedPrompts": [
+    "打开 Agent 历史接续面板，扫描并浏览本机所有 Agent 的历史任务",
+    "把当前项目在 Claude Code 里的历史对话记录完整展示出来",
+    "按原项目文件夹将我选中的 Claude Code 和 Codex 历史会话导入 Antigravity"
+  ]
+}

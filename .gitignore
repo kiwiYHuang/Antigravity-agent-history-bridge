@@ -1,0 +1,4 @@
+node_modules/
+.data/
+release/_stage/
+.DS_Store

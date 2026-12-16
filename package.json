@@ -1,0 +1,24 @@
+{
+  "name": "agy-agent-history-bridge",
+  "version": "1.2.0",
+  "private": false,
+  "description": "Browse, preview, export and continue local coding-agent conversation histories in Google Antigravity",
+  "license": "MIT",
+  "type": "module",
+  "author": "kiwiYHuang",
+  "homepage": "https://github.com/kiwiYHuang/Antigravity-agent-history-bridge",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kiwiYHuang/Antigravity-agent-history-bridge.git"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "package": "node scripts/package.mjs",
+    "test": "node --test test/bridge.test.mjs"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/ext-apps": "^1.0.0",
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "esbuild": "^0.25.0"
+  }
+}

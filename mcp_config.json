@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "bridge": {
+      "command": "node",
+      "args": [
+        "${PLUGIN_ROOT}/bin/launcher.cjs",
+        "--data_dir=${PLUGIN_DATA}"
+      ]
+    }
+  }
+}
